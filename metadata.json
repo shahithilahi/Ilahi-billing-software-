@@ -1,0 +1,6 @@
+{
+  "name": "ILAHI Billings Software",
+  "description": "Professional Indian GST Billing, Inventory, Purchases, Expenses, and Business Management System with PostgreSQL cloud sync and Android Capacitor packaging.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
